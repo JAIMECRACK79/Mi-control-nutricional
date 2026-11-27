@@ -11,3 +11,12 @@ La estructura de la página puede abrirse sin conexión después de haberla carg
 pero los estilos externos y los análisis de IA requieren internet. Los análisis
 también necesitan una clave API de Google. El perfil, la clave y los registros se
 guardan en el navegador de cada dispositivo; no se sincronizan entre móviles.
+
+## Seguimiento
+
+La sección **Inicio** muestra las calorías y los macronutrientes registrados hoy,
+con una orientación diaria sobre proteína cuando hay un peso registrado. En
+**Progreso** puedes consultar el resumen de los últimos siete días y el historial.
+Las comidas se pueden eliminar desde el historial. Al registrar una foto, usa el
+campo de texto para aclarar ingredientes, cantidades o detalles que no se vean
+bien; las estimaciones y recomendaciones son orientativas.
