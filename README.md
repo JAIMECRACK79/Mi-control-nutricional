@@ -19,4 +19,8 @@ con una orientación diaria sobre proteína cuando hay un peso registrado. En
 **Progreso** puedes consultar el resumen de los últimos siete días y el historial.
 Las comidas se pueden eliminar desde el historial. Al registrar una foto, usa el
 campo de texto para aclarar ingredientes, cantidades o detalles que no se vean
-bien; las estimaciones y recomendaciones son orientativas.
+bien; las estimaciones y recomendaciones son orientativas. En **Inicio**, el
+recomendador propone tres recetas rápidas según la hora, tus registros de hoy,
+los últimos siete días y los platos que más sueles registrar. Puedes elegir una
+para rellenar el formulario o pedir alternativas; la comida no se guarda hasta
+que confirmes el registro.
